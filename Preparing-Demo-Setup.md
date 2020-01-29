@@ -42,18 +42,45 @@ found 20 vulnerabilities (4 low, 14 moderate, 2 high)
 1. First, connect to the oada/trellis backend.
 
 2. Then click **Demo data** in the Main Menu. Wait for the app to settle (watch the progress bar)
+<p align="center">
+  <img height="300" src="https://raw.githubusercontent.com/trellisfw/trellisfw-broker/master/assets/images/demo_prep/01_main_menu_demo_data.png">
+</p>
 
 3. Then click **Demo private data** in the Main Menu. Wait for the app to settle (watch the progress bar)
+<p align="center">
+  <img height="300" src="https://raw.githubusercontent.com/trellisfw/trellisfw-broker/master/assets/images/demo_prep/02_main_menu_demo_private_data.png">
+</p>
 
 4. Refresh the App.
 
 5. Install an **OSC** from the trusted repo.
+<p align="center">
+  <img height="300" src="https://raw.githubusercontent.com/trellisfw/trellisfw-broker/master/assets/images/demo_prep/03_main_menu_install_osc.png">
+</p>
+
+<p align="center">
+  <img height="300" src="https://raw.githubusercontent.com/trellisfw/trellisfw-broker/master/assets/images/demo_prep/04_certified_repo_install_osc.png">
+</p>
 
 6. Generate a **PAC** from the recently installed OSC.
+<p align="center">
+  <img height="300" src="https://raw.githubusercontent.com/trellisfw/trellisfw-broker/master/assets/images/demo_prep/05_main_window_osc_is_shown.png">
+</p>
+
+<p align="center">
+  <img height="300" src="https://raw.githubusercontent.com/trellisfw/trellisfw-broker/master/assets/images/demo_prep/06_generate_pac_flow_completed.png">
+</p>
+
+<p align="center">
+  <img height="300" src="https://raw.githubusercontent.com/trellisfw/trellisfw-broker/master/assets/images/demo_prep/06_generate_pac_flow_steps.png">
+</p>
 
 7. Refresh the app to reflect the changes.
 
 8. Send **PAC** to the Regulator. 
+<p align="center">
+  <img height="300" src="https://raw.githubusercontent.com/trellisfw/trellisfw-broker/master/assets/images/demo_prep/07_send_pac_to_regulator.png">
+</p>
 
 9. Reset cache, refresh all apps. At this point, all necessary endpoints (resources) in the backend are created. The app is ready for demo and watches are in place. 
 
