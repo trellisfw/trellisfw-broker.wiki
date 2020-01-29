@@ -41,19 +41,21 @@ found 20 vulnerabilities (4 low, 14 moderate, 2 high)
 
 1. First, connect to the oada/trellis backend.
 
-2. Then click *Demo data* in the Main Menu. Wait for the app to settle (watch the progress bar)
+2. Then click **Demo data** in the Main Menu. Wait for the app to settle (watch the progress bar)
 
-3. Refresh the App.
+3. Then click **Demo private data** in the Main Menu. Wait for the app to settle (watch the progress bar)
 
-4. Install an OSC from the trusted repo.
+4. Refresh the App.
 
-5. Generate a PAC from the recently installed OSC.
+5. Install an **OSC** from the trusted repo.
 
-6. Refresh the app to reflect the changes.
+6. Generate a **PAC** from the recently installed OSC.
 
-7. Send PAC to the Regulator. 
+7. Refresh the app to reflect the changes.
 
-8. Reset cache, refresh all apps. At this point, all necessary endpoints (resources) in the backend are created. The app is ready for demo and watches are in place. 
+8. Send **PAC** to the Regulator. 
+
+9. Reset cache, refresh all apps. At this point, all necessary endpoints (resources) in the backend are created. The app is ready for demo and watches are in place. 
 
 
 
