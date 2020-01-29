@@ -31,3 +31,32 @@ added 2139 packages from 833 contributors and audited 933340 packages in 55.87s
 found 20 vulnerabilities (4 low, 14 moderate, 2 high)
   run `npm audit fix` to fix them, or `npm audit` for details
 ```
+
+## Start the broker
+```
+~/repos/trellisfw/demo/trellisfw-broker npm run start
+```
+
+## Uploading demo data
+
+1. First, connect to the oada/trellis backend.
+
+2. Then click *Demo data* in the Main Menu. Wait for the app to settle (watch the progress bar)
+
+3. Refresh the App.
+
+4. Install an OSC from the trusted repo.
+
+5. Generate a PAC from the recently installed OSC.
+
+6. Refresh the app to reflect the changes.
+
+7. Send PAC to the Regulator. 
+
+8. Reset cache, refresh all apps. At this point, all necessary endpoints (resources) in the backend are created. The app is ready for demo and watches are in place. 
+
+
+
+
+
+
