@@ -63,7 +63,7 @@ found 20 vulnerabilities (4 low, 14 moderate, 2 high)
   <img height="300" src="https://raw.githubusercontent.com/trellisfw/trellisfw-broker/master/assets/images/demo_prep/04_certified_repo_install_osc.png">
 </p>
 
-6. Generate a **PAC** from the recently installed OSC.
+6. Refresh the App then Generate a **PAC** from the recently installed OSC.
 <p align="center">
   <img height="300" src="https://raw.githubusercontent.com/trellisfw/trellisfw-broker/master/assets/images/demo_prep/05_main_window_osc_is_shown.png">
 </p>
