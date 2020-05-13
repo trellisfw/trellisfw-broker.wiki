@@ -52,6 +52,8 @@ found 20 vulnerabilities (4 low, 14 moderate, 2 high)
   <img height="300" src="https://raw.githubusercontent.com/trellisfw/trellisfw-broker/master/assets/images/demo_prep/02_main_menu_demo_private_data.png">
 </p>
 
+3.1 Click **Filtered private data**
+
 4. Refresh the App.
 
 5. Install an **OSC** from the trusted repo.
